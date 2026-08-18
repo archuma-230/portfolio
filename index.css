@@ -1,0 +1,341 @@
+/* =========================================
+   SKILLS SECTION
+========================================= */
+
+#skills {
+  background: #f8f9fa;
+}
+
+.skill-box {
+  position: relative;
+  background: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 2px solid #e0e0e0;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+  cursor: pointer;
+  height: 100%;
+}
+
+.skill-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+  border-color: #0d6efd;
+}
+
+.skill-content {
+  padding: 30px;
+  transition: all 0.4s ease;
+}
+
+.skill-content h4 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.skill-content p {
+  color: #555;
+  margin: 0;
+}
+
+
+/* =========================================
+   EDUCATION SECTION
+========================================= */
+
+.edu-box {
+  border-left: 4px solid #0dcaf0;
+  background: #f8f9fa;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.edu-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+/* =========================================
+   COURSE SECTION
+========================================= */
+
+.course-section {
+  border-radius: 40px 40px 0 0;
+}
+
+.course-box {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  transition: all 0.4s ease;
+  gap: 20px;
+}
+
+.course-box:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.course-icon {
+  font-size: 60px;
+  background: linear-gradient(45deg, #007bff, #6610f2);
+  color: white;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.4s ease;
+}
+
+.course-box:hover .course-icon {
+  transform: rotate(10deg) scale(1.1);
+}
+
+.course-content h4 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.course-content p {
+  color: #555;
+  margin: 0;
+}
+
+
+/* =========================================
+   INTERNSHIP SECTION
+========================================= */
+
+.internship-section {
+  background-color: #f8f9fa;
+}
+
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Vertical timeline line */
+.timeline::before {
+  content: "";
+  position: absolute;
+  width: 4px;
+  background: linear-gradient(#007bff, #6610f2);
+  top: 0;
+  bottom: 0;
+  left: 20px;
+  border-radius: 5px;
+}
+
+
+/* Timeline Item */
+.timeline-item {
+  position: relative;
+  margin-bottom: 50px;
+  padding-left: 60px;
+}
+
+
+/* Timeline Dot */
+.timeline-dot {
+  position: absolute;
+  left: 12px;
+  width: 18px;
+  height: 18px;
+  background: #007bff;
+  border-radius: 50%;
+  border: 4px solid white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Timeline Content */
+.timeline-content {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+}
+
+.timeline-content:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Company Badge */
+.company-badge {
+  display: inline-block;
+  background: linear-gradient(45deg, #007bff, #6610f2);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+
+/* Timeline Heading */
+.timeline-content h4 {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+
+/* Timeline List */
+.timeline-content ul {
+  padding-left: 18px;
+}
+
+.timeline-content ul li {
+  margin-bottom: 8px;
+  color: #555;
+}
+
+
+/* =========================================
+   SOCIAL ICONS
+========================================= */
+
+.social-icons a {
+  font-size: 28px;
+  margin: 0 15px;
+  color: #333;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icons a:hover {
+  color: #007bff;
+  transform: translateY(-5px) scale(1.2);
+}
+
+
+/* =========================================
+   RESUME SECTION
+========================================= */
+
+.resume-section {
+  background-color: rgb(244, 241, 247);
+  color: black;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.resume-section h2 {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.resume-btn {
+  padding: 12px 30px;
+  font-size: 18px;
+  border-radius: 30px;
+  transition: all 0.4s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.resume-btn:hover {
+  transform: translateY(-5px);
+  background-color: #fff;
+  color: #4e73df;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+  background-color: #111;
+  color: #ccc;
+  padding: 40px 0;
+}
+
+.footer a {
+  color: #ccc;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer a:hover {
+  color: #1cc88a;
+}
+
+.footer-bottom {
+  border-top: 1px solid #444;
+  margin-top: 20px;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+/* Tablets */
+@media (max-width: 768px) {
+
+  .course-box {
+    text-align: center;
+  }
+
+  .timeline::before {
+    left: 10px;
+  }
+
+  .timeline-item {
+    padding-left: 40px;
+  }
+
+  .timeline-dot {
+    left: 2px;
+  }
+
+}
+
+
+/* Mobile */
+@media (max-width: 576px) {
+
+  .resume-section {
+    padding: 40px 15px;
+  }
+
+  .resume-btn {
+    width: 100%;
+  }
+
+  .skill-content {
+    padding: 20px;
+  }
+
+  .course-box {
+    padding: 20px;
+  }
+
+  .course-icon {
+    width: 80px;
+    height: 80px;
+    font-size: 45px;
+  }
+
+  .timeline-content {
+    padding: 20px;
+  }
+
+  .social-icons a {
+    font-size: 24px;
+    margin: 0 10px;
+  }
+
+}

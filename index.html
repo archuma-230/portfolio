@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <link rel="stylesheet" href="./index.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body data-spy="scroll" data-target=".navbar" style="padding-top: 70px; font-family: Georgia;
+">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+    <div class="container">
+
+
+      <a class="navbar-brand fw-bold" href="#">Archana </a>
+      <a class="navbar-brand fw-bold d-none d-lg-block" href="#">(MERN Stack Developer) </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Menu Items -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#skills">Skills</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#projects">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#internship">Internship</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#course">Course</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#resume">Resume</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#education">Education</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- About Section -->
+
+  <section class="about py-5 bg-light" id="about">
+    <div class="container">
+
+      <h2 class="text-center fw-bold mb-5">About Me</h2>
+
+      <div class="row align-items-center g-4">
+
+
+        <div class="col-12 col-lg-6 text-center text-lg-start">
+
+          <h3 class="fw-bold">Hi, I'm Archana</h3>
+          <h4 class="text-info fw-semibold mb-3">MERN Stack Developer</h4>
+
+          <p class="text-muted" id="aboutPara1">
+            I am a MERN Stack Developer with hands-on training at Algorian Software Solutions, an
+            internship at Bluekode Solutions, and a 6-month course completed at Bluekode Academy. I enjoy
+            transforming ideas into interactive digital experiences.
+          </p>
+
+          <p class="text-muted" id="aboutPara2">
+            Skilled in building responsive and scalable web applications using
+            <span class="fw-semibold text-dark">MongoDB, Express.js, React, and Node.js</span>,
+            with a focus on crafting user-centric front-end interfaces.
+          </p>
+
+
+          <a href="#projects" class="btn btn-info mt-3 px-4">
+            View My Work
+          </a>
+          <div class="social-icons mt-4">
+            <a href="https://github.com/archu-230" target="_blank">
+              <i class="bi bi-github"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/archana-muthu-640736280" target="_blank">
+              <i class="bi bi-linkedin"></i>
+            </a>
+
+            <a href="mailto:muthuarchana397@gmail.com" id="aboutEmailLink">
+              <i class="bi bi-envelope-fill"></i>
+            </a>
+          </div>
+        </div>
+
+
+        <div class="col-12 col-lg-6 text-center">
+          <img src="./archana.png" alt="Archana" class="img-fluid rounded-circle shadow" style="max-width: 280px;">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <section id="skills" class="py-5">
+    <div class="container">
+
+      <h2 class="text-center fw-bold mb-5">Skills</h2>
+
+      <div class="row g-4" id="skillsRow"></div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+  <!-- Projects Section -->
+  <div class="container py-5" id="projects">
+    <div class="row g-4 justify-content-center" id="projectsRow">
+      <h2 class="text-center fw-bold mb-5">Projects</h2>
+
+      <!-- Project 1 -->
+      <div class="col-12 col-sm-6 col-lg-4 project-card" data-project="0">
+        <div class="card h-100 shadow-sm">
+          <img src="./food.png" class="card-img-top project-img" alt="">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title project-title"></h5>
+            <p class="card-text flex-grow-1 project-desc"></p>
+            <div class="mt-auto">
+              <a href="#" class="btn btn-primary btn-sm me-2">Live Demo</a>
+              <a href="#" class="btn btn-outline-secondary btn-sm">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-12 col-sm-6 col-lg-4 project-card" data-project="1">
+        <div class="card h-100 shadow-sm">
+          <img src="./jio.png" class="card-img-top project-img" alt="">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title project-title"></h5>
+            <p class="card-text flex-grow-1 project-desc"></p>
+            <div class="mt-auto">
+              <a href="#" class="btn btn-primary btn-sm me-2">Live Demo</a>
+              <a href="#" class="btn btn-outline-secondary btn-sm">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-12 col-sm-6 col-lg-4 project-card" data-project="2">
+        <div class="card h-100 shadow-sm">
+          <img src="./sports.png" class="card-img-top project-img" alt="">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title project-title"></h5>
+            <p class="card-text flex-grow-1 project-desc"></p>
+            <div class="mt-auto">
+              <a href="#" class="btn btn-primary btn-sm me-2">Live Demo</a>
+              <a href="#" class="btn btn-outline-secondary btn-sm">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- intern -->
+
+
+  <section class="internship-section py-5" id="internship">
+    <div class="container">
+      <h2 class="section-title text-center mb-5 fw-bold">Internship Experience</h2>
+
+      <div class="timeline" id="timelineContainer">
+
+        <!-- Experience 1 -->
+        <div class="timeline-item exp-item" data-aos="fade-right" data-exp="0">
+          <div class="timeline-dot"></div>
+
+          <div class="timeline-content">
+            <span class="company-badge exp-company"></span>
+            <h4 class="exp-role"></h4>
+
+            <ul class="exp-list"></ul>
+          </div>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="timeline-item exp-item" data-aos="fade-left" data-exp="1">
+          <div class="timeline-dot"></div>
+
+          <div class="timeline-content">
+            <span class="company-badge exp-company"></span>
+            <h4 class="exp-role"></h4>
+
+            <ul class="exp-list"></ul>
+          </div>
+        </div>
+
+      
+      </div>
+    </div>
+  </section>
+
+
+  <section class="resume-section" id="resume">
+    <div class="container">
+      <h2>Download My Resume</h2>
+      <p class="mb-4">Click a button below to view or download my updated resume.</p>
+
+      <a href="https://drive.google.com/file/d/1wtTi0ZEza3BZ_waAMTwrI3Hi3HWVEr2Q/view?usp=sharing" target="_blank" download class="btn btn-light resume-btn me-2 mb-2" id="downloadBtn">
+        📄 Download Resume (PDF)
+      </a>
+
+    
+    </div>
+  </section>
+
+
+
+
+  <section class="course-section py-5" id="course">
+    <div class="container">
+      <h2 class="section-title text-center mb-5 text-dark fw-bold">
+        Course Completion
+      </h2>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-10 col-12" data-aos="zoom-in">
+
+          <div class="course-box d-flex flex-column flex-md-row align-items-center">
+
+
+            <div class="course-icon text-center">
+              🎓
+            </div>
+
+
+            <div class="course-content text-center text-md-start">
+              <h4>Bluekode Academy</h4>
+              <p>
+                Successfully completed a comprehensive technical training program
+                focused on modern web development technologies. Strengthened
+                practical knowledge through real-time projects, assignments,
+                and hands-on implementation.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Education Section -->
+  <section id="education" class="py-5">
+    <div class="container">
+
+      <h2 class="text-center fw-bold mb-5">Education</h2>
+
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-10">
+
+          <!-- Education 1 -->
+          <div class="edu-box p-4 mb-4 shadow-sm">
+            <h5 class="fw-bold mb-1">Bachelor of Engineering – Computer Science (Honours)</h5>
+            <p class="mb-1 text-muted">JCT College of Engineering and Technology</p>
+            <p class="mb-1">Academic Percentage: 89%</p>
+            <p class="mb-0">First Class with Distinction</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container">
+
+      <h2 class="text-center fw-bold mb-5">Contact Me</h2>
+
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-6">
+
+          <div class="card shadow p-4">
+            <form id="contactForm">
+
+              <div class="mb-3">
+                <label class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="name" required>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" rows="4" id="message" required></textarea>
+              </div>
+
+              <div class="d-grid gap-2">
+                <button type="button" class="btn btn-primary" onclick="sendEmail()">
+                  Send via Email
+                </button>
+
+                <button type="button" class="btn btn-success" onclick="sendWhatsApp()">
+                  Send via WhatsApp
+                </button>
+              </div>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row text-center text-md-start">
+
+        <!-- About -->
+        <div class="col-md-4 mb-3">
+          <h5 class="text-white">About Me</h5>
+          <p>I am a passionate developer creating responsive and modern web applications.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-4 mb-3">
+          <h5 class="text-white">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-md-4 mb-3">
+          <h5 class="text-white">Contact</h5>
+          <p id="footerEmail">Email: muthuarchana397@gmail.com</p>
+          <p id="footerPhone">Phone: +91 9790205056</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 Archana | All Rights Reserved
+      </div>
+    </div>
+  </footer>
+
+  <script src="./index.js"></script>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
