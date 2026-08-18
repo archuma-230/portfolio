@@ -49,10 +49,7 @@ function sendWhatsApp() {
    =========================================================== */
 
 const resumeSkills = [
-  {
-    name: "HTML",
-    desc: "Strong knowledge of HTML5 for creating semantic and accessible web pages."
-  },
+  
   {
     name: "CSS",
     desc: "Skilled in CSS3 for styling layouts and building responsive designs."
