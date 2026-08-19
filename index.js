@@ -49,7 +49,10 @@ function sendWhatsApp() {
    =========================================================== */
 
 const resumeSkills = [
-  
+  {
+    name: "HTML",
+    desc: "Skilled in HTML for structuring the webpage."
+  },
   {
     name: "CSS",
     desc: "Skilled in CSS3 for styling layouts and building responsive designs."
@@ -96,20 +99,21 @@ const resumeSkills = [
   }
 ];
 const resumeProjects = [
+
   {
-    img: "./food.png",
-    title: "UMS – User Management System",
-    desc: "Developed a full-stack User Management System with secure authentication, user creation, updating, deletion, profile management, and RESTful API integration. Tech: MongoDB, Express.js, React.js, Node.js, JavaScript, HTML5, CSS3.",
-  },
-  {
-    img: "./jio.png",
+    img: "./lms.png",
     title: "LMS – Learning Management System",
-    desc: "Developed a full-stack Learning Management System with course management, student and instructor dashboards, video lessons, quizzes, progress tracking, and secure authentication. Tech: MongoDB, Express.js, React.js, Node.js, JavaScript, HTML5, CSS3.",
+    desc: "Developed a full-stack Learning Management System with course management, student and instructor dashboards, video lessons. Tech: MongoDB, Express.js, React.js, Node.js.",
   },
   {
-    img: "./sports.png",
-    title: "Salford – Ecommerce Website",
-    desc: "Developed a full-stack food delivery platform with user authentication, restaurant management, cart functionality, and order management. Tech: MongoDB, Express.js, React.js, Node.js, REST API.",
+    img: "/spark.png",
+    title: "Spark Stack – Freelancing Platform",
+    desc: "Developed a MERN-based freelancing platform with separate client and developer logins, project management, and role-based access. Tech: MongoDB, Express.js, React.js, Node.js.",
+  },
+    {
+    img: "./food.png",
+    title: "Foodie – Food Delivery Platfor",
+    desc: "Developed a MERN-based food delivery platform with customer, restaurant owner, and delivery partner logins, order management, and role-based access. Tech: MongoDB, Express.js, React.js, Node.js.",
   },
 ];
 
